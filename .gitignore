@@ -1,0 +1,13 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Data faylları (müəllimin Dropbox-undan gəlir, repoya düşməsin)
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+.venv/
+
+# Böyük fayl: müəllimin PIL dərsi, içində 30 MB şəkil çıxışı var
+kohne_isler/2026-11-27.ipynb
